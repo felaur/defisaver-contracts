@@ -1,0 +1,4521 @@
+{
+  "contractName": "ISoloMargin",
+  "abi": [
+    {
+      "constant": false,
+      "inputs": [
+        {
+          "components": [
+            {
+              "name": "owner",
+              "type": "address"
+            },
+            {
+              "name": "number",
+              "type": "uint256"
+            }
+          ],
+          "name": "accounts",
+          "type": "tuple[]"
+        },
+        {
+          "components": [
+            {
+              "name": "actionType",
+              "type": "uint8"
+            },
+            {
+              "name": "accountId",
+              "type": "uint256"
+            },
+            {
+              "components": [
+                {
+                  "name": "sign",
+                  "type": "bool"
+                },
+                {
+                  "name": "denomination",
+                  "type": "uint8"
+                },
+                {
+                  "name": "ref",
+                  "type": "uint8"
+                },
+                {
+                  "name": "value",
+                  "type": "uint256"
+                }
+              ],
+              "name": "amount",
+              "type": "tuple"
+            },
+            {
+              "name": "primaryMarketId",
+              "type": "uint256"
+            },
+            {
+              "name": "secondaryMarketId",
+              "type": "uint256"
+            },
+            {
+              "name": "otherAddress",
+              "type": "address"
+            },
+            {
+              "name": "otherAccountId",
+              "type": "uint256"
+            },
+            {
+              "name": "data",
+              "type": "bytes"
+            }
+          ],
+          "name": "actions",
+          "type": "tuple[]"
+        }
+      ],
+      "name": "operate",
+      "outputs": [],
+      "payable": false,
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "metadata": "{\"compiler\":{\"version\":\"0.5.7+commit.6da8b019\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"constant\":false,\"inputs\":[{\"components\":[{\"name\":\"owner\",\"type\":\"address\"},{\"name\":\"number\",\"type\":\"uint256\"}],\"name\":\"accounts\",\"type\":\"tuple[]\"},{\"components\":[{\"name\":\"actionType\",\"type\":\"uint8\"},{\"name\":\"accountId\",\"type\":\"uint256\"},{\"components\":[{\"name\":\"sign\",\"type\":\"bool\"},{\"name\":\"denomination\",\"type\":\"uint8\"},{\"name\":\"ref\",\"type\":\"uint8\"},{\"name\":\"value\",\"type\":\"uint256\"}],\"name\":\"amount\",\"type\":\"tuple\"},{\"name\":\"primaryMarketId\",\"type\":\"uint256\"},{\"name\":\"secondaryMarketId\",\"type\":\"uint256\"},{\"name\":\"otherAddress\",\"type\":\"address\"},{\"name\":\"otherAccountId\",\"type\":\"uint256\"},{\"name\":\"data\",\"type\":\"bytes\"}],\"name\":\"actions\",\"type\":\"tuple[]\"}],\"name\":\"operate\",\"outputs\":[],\"payable\":false,\"stateMutability\":\"nonpayable\",\"type\":\"function\"}],\"devdoc\":{\"methods\":{}},\"userdoc\":{\"methods\":{}}},\"settings\":{\"compilationTarget\":{\"/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/DydxProtocol.sol\":\"ISoloMargin\"},\"evmVersion\":\"petersburg\",\"libraries\":{},\"optimizer\":{\"enabled\":false,\"runs\":200},\"remappings\":[]},\"sources\":{\"/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/interfaces/ERC20.sol\":{\"keccak256\":\"0x6ac2392e22449dc140012d608ae5acce376a7449205cc5bb9e4de7e0431a7c39\",\"urls\":[\"bzzr://ee896384a916ff1dbd697b77bf15a6b31a7415463254be5d1313d3f7e1221f0b\"]},\"/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/ProtocolInterface.sol\":{\"keccak256\":\"0x50b1d86ba98473abc5c93aa2ceeffb2906472574d277fb9389b07eee8dcc5c3d\",\"urls\":[\"bzzr://8b03d6a8a32cf5d824fc78c837157099faccfb941158f9693fbfe19d3a617535\"]},\"/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/DydxProtocol.sol\":{\"keccak256\":\"0xabc35ade41e4a73a03032191892a29f94c93cf369ccaa26f11a3480ddc5e9fbd\",\"urls\":[\"bzzr://72faedeea378d3cd7c9628ccf34670442ce1ea862fc6579a4257be0d93742eee\"]},\"/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Account.sol\":{\"keccak256\":\"0x4c27c617b01972ddb8ca160454284ed09f3ec6f7abd667c31ca9f38805738d33\",\"urls\":[\"bzzr://ad0dd4229cea4f8c5b877a653766cf413d733e442cfc448ffd715e786d7b5216\"]},\"/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Actions.sol\":{\"keccak256\":\"0xa3def9f1d58c1a353cd5412df8027674226000fd0b1cf52f3e11d6b4428fe2dc\",\"urls\":[\"bzzr://955e36c7bd9e222b58764b755169056c4225fc0561fdd88bb71ce7f1e2782a41\"]},\"/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Math.sol\":{\"keccak256\":\"0x05162cffa6d5479b6555e03af67b75e63d85272a3c3d3d2630a127ffa811ba41\",\"urls\":[\"bzzr://0e784dccf35201ef16030ec531028252d590936d75f0200f368a7e5981046af4\"]},\"/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Require.sol\":{\"keccak256\":\"0x6ecb512d52bb5cb36ba26b98877240e0b23eb3310df5dc61f82c655dc974d04b\",\"urls\":[\"bzzr://826485117e00106f438a7e64ecc32b2c3705e02d9bd6035dbdc5f9faaa19482c\"]},\"/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Types.sol\":{\"keccak256\":\"0x35c04c154e9ef818a3e1b59eb748565645864d5f8f2bc696c1f425a8ade9ab00\",\"urls\":[\"bzzr://8b2db9cb583f79fc2b74a70b270667f6a3bc54c3afef6a2d56e0d2ec5b8ca725\"]},\"openzeppelin-solidity/contracts/math/SafeMath.sol\":{\"keccak256\":\"0x965012d27b4262d7a41f5028cbb30c51ebd9ecd4be8fb30380aaa7a3c64fbc8b\",\"urls\":[\"bzzr://41ca38f6b0fa4b77b0feec43e422cfbec48b7eb38a41edf0b85c77e8d9a296b1\"]}},\"version\":1}",
+  "bytecode": "0x",
+  "deployedBytecode": "0x",
+  "sourceMap": "",
+  "deployedSourceMap": "",
+  "source": "pragma solidity ^0.5.0;\npragma experimental ABIEncoderV2;\n\nimport \"../ProtocolInterface.sol\";\nimport \"./lib/Actions.sol\";\nimport \"./lib/Account.sol\";\nimport \"./lib/Types.sol\";\nimport \"../../interfaces/ERC20.sol\";\n\ncontract ISoloMargin {\n    function operate(\n        Account.Info[] memory accounts,\n        Actions.ActionArgs[] memory actions\n    ) public;\n}\n\ncontract DydxProtocol is ProtocolInterface {\n\n    ISoloMargin public soloMargin;\n    ERC20 public dai;\n\n    constructor(address _soloMargin, address _daiAddress) public {\n        soloMargin = ISoloMargin(_soloMargin);\n        dai = ERC20(_daiAddress);\n        dai.approve(address(soloMargin), uint(-1));\n    }\n\n    function deposit(address _user, uint _amount) public {\n        require(dai.transferFrom(_user, address(this), _amount));\n\n        Account.Info[] memory accounts = new Account.Info[](1);\n        accounts[0] = Account.Info({\n            owner: address(this),\n            number: 0\n        });\n\n        Actions.ActionArgs[] memory actions = new Actions.ActionArgs[](1);\n        Types.AssetAmount memory amount = Types.AssetAmount({\n            sign: true,\n            denomination: Types.AssetDenomination.Wei,\n            ref: Types.AssetReference.Delta,\n            value: _amount\n        });\n\n        actions[0] = Actions.ActionArgs({\n            actionType: Actions.ActionType.Deposit,\n            accountId: 0,\n            amount: amount,\n            primaryMarketId: 1, //dai market id\n            otherAddress: address(this),\n            secondaryMarketId: 0, //not used\n            otherAccountId: 0, //not used\n            data: \"\" //not used\n        });\n\n        soloMargin.operate(accounts, actions);\n    }\n\n    function withdraw(address _user, uint _amount) public {\n\n    }\n}\n",
+  "sourcePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/DydxProtocol.sol",
+  "ast": {
+    "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/DydxProtocol.sol",
+    "exportedSymbols": {
+      "DydxProtocol": [
+        7705
+      ],
+      "ISoloMargin": [
+        7562
+      ]
+    },
+    "id": 7706,
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 7546,
+        "literals": [
+          "solidity",
+          "^",
+          "0.5",
+          ".0"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "0:23:46"
+      },
+      {
+        "id": 7547,
+        "literals": [
+          "experimental",
+          "ABIEncoderV2"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "24:33:46"
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/ProtocolInterface.sol",
+        "file": "../ProtocolInterface.sol",
+        "id": 7548,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 7518,
+        "src": "59:34:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Actions.sol",
+        "file": "./lib/Actions.sol",
+        "id": 7549,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 8291,
+        "src": "94:27:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Account.sol",
+        "file": "./lib/Account.sol",
+        "id": 7550,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 7750,
+        "src": "122:27:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Types.sol",
+        "file": "./lib/Types.sol",
+        "id": 7551,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 9641,
+        "src": "150:25:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/interfaces/ERC20.sol",
+        "file": "../../interfaces/ERC20.sol",
+        "id": 7552,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 6731,
+        "src": "176:36:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "baseContracts": [],
+        "contractDependencies": [],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": false,
+        "id": 7562,
+        "linearizedBaseContracts": [
+          7562
+        ],
+        "name": "ISoloMargin",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "body": null,
+            "documentation": null,
+            "id": 7561,
+            "implemented": false,
+            "kind": "function",
+            "modifiers": [],
+            "name": "operate",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 7559,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 7555,
+                  "name": "accounts",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7561,
+                  "src": "267:30:46",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                    "typeString": "struct Account.Info[]"
+                  },
+                  "typeName": {
+                    "baseType": {
+                      "contractScope": null,
+                      "id": 7553,
+                      "name": "Account.Info",
+                      "nodeType": "UserDefinedTypeName",
+                      "referencedDeclaration": 7719,
+                      "src": "267:12:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_Info_$7719_storage_ptr",
+                        "typeString": "struct Account.Info"
+                      }
+                    },
+                    "id": 7554,
+                    "length": null,
+                    "nodeType": "ArrayTypeName",
+                    "src": "267:14:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_Info_$7719_storage_$dyn_storage_ptr",
+                      "typeString": "struct Account.Info[]"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 7558,
+                  "name": "actions",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7561,
+                  "src": "307:35:46",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                    "typeString": "struct Actions.ActionArgs[]"
+                  },
+                  "typeName": {
+                    "baseType": {
+                      "contractScope": null,
+                      "id": 7556,
+                      "name": "Actions.ActionArgs",
+                      "nodeType": "UserDefinedTypeName",
+                      "referencedDeclaration": 7794,
+                      "src": "307:18:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_ActionArgs_$7794_storage_ptr",
+                        "typeString": "struct Actions.ActionArgs"
+                      }
+                    },
+                    "id": 7557,
+                    "length": null,
+                    "nodeType": "ArrayTypeName",
+                    "src": "307:20:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_storage_$dyn_storage_ptr",
+                      "typeString": "struct Actions.ActionArgs[]"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "257:91:46"
+            },
+            "returnParameters": {
+              "id": 7560,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "355:0:46"
+            },
+            "scope": 7562,
+            "src": "241:115:46",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          }
+        ],
+        "scope": 7706,
+        "src": "214:144:46"
+      },
+      {
+        "baseContracts": [
+          {
+            "arguments": null,
+            "baseName": {
+              "contractScope": null,
+              "id": 7563,
+              "name": "ProtocolInterface",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 7517,
+              "src": "385:17:46",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_ProtocolInterface_$7517",
+                "typeString": "contract ProtocolInterface"
+              }
+            },
+            "id": 7564,
+            "nodeType": "InheritanceSpecifier",
+            "src": "385:17:46"
+          }
+        ],
+        "contractDependencies": [
+          7517
+        ],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": true,
+        "id": 7705,
+        "linearizedBaseContracts": [
+          7705,
+          7517
+        ],
+        "name": "DydxProtocol",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "constant": false,
+            "id": 7566,
+            "name": "soloMargin",
+            "nodeType": "VariableDeclaration",
+            "scope": 7705,
+            "src": "410:29:46",
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+              "typeString": "contract ISoloMargin"
+            },
+            "typeName": {
+              "contractScope": null,
+              "id": 7565,
+              "name": "ISoloMargin",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 7562,
+              "src": "410:11:46",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                "typeString": "contract ISoloMargin"
+              }
+            },
+            "value": null,
+            "visibility": "public"
+          },
+          {
+            "constant": false,
+            "id": 7568,
+            "name": "dai",
+            "nodeType": "VariableDeclaration",
+            "scope": 7705,
+            "src": "445:16:46",
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_contract$_ERC20_$6730",
+              "typeString": "contract ERC20"
+            },
+            "typeName": {
+              "contractScope": null,
+              "id": 7567,
+              "name": "ERC20",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 6730,
+              "src": "445:5:46",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_ERC20_$6730",
+                "typeString": "contract ERC20"
+              }
+            },
+            "value": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 7599,
+              "nodeType": "Block",
+              "src": "529:140:46",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 7579,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "id": 7575,
+                      "name": "soloMargin",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 7566,
+                      "src": "539:10:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                        "typeString": "contract ISoloMargin"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "arguments": [
+                        {
+                          "argumentTypes": null,
+                          "id": 7577,
+                          "name": "_soloMargin",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 7570,
+                          "src": "564:11:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": [
+                          {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        ],
+                        "id": 7576,
+                        "name": "ISoloMargin",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7562,
+                        "src": "552:11:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_contract$_ISoloMargin_$7562_$",
+                          "typeString": "type(contract ISoloMargin)"
+                        }
+                      },
+                      "id": 7578,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "kind": "typeConversion",
+                      "lValueRequested": false,
+                      "names": [],
+                      "nodeType": "FunctionCall",
+                      "src": "552:24:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                        "typeString": "contract ISoloMargin"
+                      }
+                    },
+                    "src": "539:37:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                      "typeString": "contract ISoloMargin"
+                    }
+                  },
+                  "id": 7580,
+                  "nodeType": "ExpressionStatement",
+                  "src": "539:37:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 7585,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "id": 7581,
+                      "name": "dai",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 7568,
+                      "src": "586:3:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_ERC20_$6730",
+                        "typeString": "contract ERC20"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "arguments": [
+                        {
+                          "argumentTypes": null,
+                          "id": 7583,
+                          "name": "_daiAddress",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 7572,
+                          "src": "598:11:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": [
+                          {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        ],
+                        "id": 7582,
+                        "name": "ERC20",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 6730,
+                        "src": "592:5:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_contract$_ERC20_$6730_$",
+                          "typeString": "type(contract ERC20)"
+                        }
+                      },
+                      "id": 7584,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "kind": "typeConversion",
+                      "lValueRequested": false,
+                      "names": [],
+                      "nodeType": "FunctionCall",
+                      "src": "592:18:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_ERC20_$6730",
+                        "typeString": "contract ERC20"
+                      }
+                    },
+                    "src": "586:24:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_ERC20_$6730",
+                      "typeString": "contract ERC20"
+                    }
+                  },
+                  "id": 7586,
+                  "nodeType": "ExpressionStatement",
+                  "src": "586:24:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "arguments": [
+                          {
+                            "argumentTypes": null,
+                            "id": 7591,
+                            "name": "soloMargin",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 7566,
+                            "src": "640:10:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                              "typeString": "contract ISoloMargin"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                              "typeString": "contract ISoloMargin"
+                            }
+                          ],
+                          "id": 7590,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "632:7:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": "address"
+                        },
+                        "id": 7592,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "632:19:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      },
+                      {
+                        "argumentTypes": null,
+                        "arguments": [
+                          {
+                            "argumentTypes": null,
+                            "id": 7595,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": true,
+                            "lValueRequested": false,
+                            "nodeType": "UnaryOperation",
+                            "operator": "-",
+                            "prefix": true,
+                            "src": "658:2:46",
+                            "subExpression": {
+                              "argumentTypes": null,
+                              "hexValue": "31",
+                              "id": 7594,
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": true,
+                              "kind": "number",
+                              "lValueRequested": false,
+                              "nodeType": "Literal",
+                              "src": "659:1:46",
+                              "subdenomination": null,
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_rational_1_by_1",
+                                "typeString": "int_const 1"
+                              },
+                              "value": "1"
+                            },
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_rational_minus_1_by_1",
+                              "typeString": "int_const -1"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_rational_minus_1_by_1",
+                              "typeString": "int_const -1"
+                            }
+                          ],
+                          "id": 7593,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "653:4:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_uint256_$",
+                            "typeString": "type(uint256)"
+                          },
+                          "typeName": "uint"
+                        },
+                        "id": 7596,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "653:8:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_uint256",
+                          "typeString": "uint256"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        },
+                        {
+                          "typeIdentifier": "t_uint256",
+                          "typeString": "uint256"
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 7587,
+                        "name": "dai",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7568,
+                        "src": "620:3:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_ERC20_$6730",
+                          "typeString": "contract ERC20"
+                        }
+                      },
+                      "id": 7589,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "approve",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 6707,
+                      "src": "620:11:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_address_$_t_uint256_$returns$_t_bool_$",
+                        "typeString": "function (address,uint256) external returns (bool)"
+                      }
+                    },
+                    "id": 7597,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "620:42:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_bool",
+                      "typeString": "bool"
+                    }
+                  },
+                  "id": 7598,
+                  "nodeType": "ExpressionStatement",
+                  "src": "620:42:46"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 7600,
+            "implemented": true,
+            "kind": "constructor",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 7573,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 7570,
+                  "name": "_soloMargin",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7600,
+                  "src": "480:19:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 7569,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "480:7:46",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 7572,
+                  "name": "_daiAddress",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7600,
+                  "src": "501:19:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 7571,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "501:7:46",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "479:42:46"
+            },
+            "returnParameters": {
+              "id": 7574,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "529:0:46"
+            },
+            "scope": 7705,
+            "src": "468:201:46",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 7695,
+              "nodeType": "Block",
+              "src": "728:961:46",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "arguments": [
+                          {
+                            "argumentTypes": null,
+                            "id": 7610,
+                            "name": "_user",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 7602,
+                            "src": "763:5:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_address",
+                              "typeString": "address"
+                            }
+                          },
+                          {
+                            "argumentTypes": null,
+                            "arguments": [
+                              {
+                                "argumentTypes": null,
+                                "id": 7612,
+                                "name": "this",
+                                "nodeType": "Identifier",
+                                "overloadedDeclarations": [],
+                                "referencedDeclaration": 9919,
+                                "src": "778:4:46",
+                                "typeDescriptions": {
+                                  "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                  "typeString": "contract DydxProtocol"
+                                }
+                              }
+                            ],
+                            "expression": {
+                              "argumentTypes": [
+                                {
+                                  "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                  "typeString": "contract DydxProtocol"
+                                }
+                              ],
+                              "id": 7611,
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": true,
+                              "lValueRequested": false,
+                              "nodeType": "ElementaryTypeNameExpression",
+                              "src": "770:7:46",
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_type$_t_address_$",
+                                "typeString": "type(address)"
+                              },
+                              "typeName": "address"
+                            },
+                            "id": 7613,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": false,
+                            "kind": "typeConversion",
+                            "lValueRequested": false,
+                            "names": [],
+                            "nodeType": "FunctionCall",
+                            "src": "770:13:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_address",
+                              "typeString": "address"
+                            }
+                          },
+                          {
+                            "argumentTypes": null,
+                            "id": 7614,
+                            "name": "_amount",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 7604,
+                            "src": "785:7:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_uint256",
+                              "typeString": "uint256"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_address",
+                              "typeString": "address"
+                            },
+                            {
+                              "typeIdentifier": "t_address",
+                              "typeString": "address"
+                            },
+                            {
+                              "typeIdentifier": "t_uint256",
+                              "typeString": "uint256"
+                            }
+                          ],
+                          "expression": {
+                            "argumentTypes": null,
+                            "id": 7608,
+                            "name": "dai",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 7568,
+                            "src": "746:3:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_ERC20_$6730",
+                              "typeString": "contract ERC20"
+                            }
+                          },
+                          "id": 7609,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "memberName": "transferFrom",
+                          "nodeType": "MemberAccess",
+                          "referencedDeclaration": 6698,
+                          "src": "746:16:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_function_external_nonpayable$_t_address_$_t_address_$_t_uint256_$returns$_t_bool_$",
+                            "typeString": "function (address,address,uint256) external returns (bool)"
+                          }
+                        },
+                        "id": 7615,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "functionCall",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "746:47:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_bool",
+                          "typeString": "bool"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_bool",
+                          "typeString": "bool"
+                        }
+                      ],
+                      "id": 7607,
+                      "name": "require",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [
+                        9786,
+                        9787
+                      ],
+                      "referencedDeclaration": 9786,
+                      "src": "738:7:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
+                        "typeString": "function (bool) pure"
+                      }
+                    },
+                    "id": 7616,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "738:56:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 7617,
+                  "nodeType": "ExpressionStatement",
+                  "src": "738:56:46"
+                },
+                {
+                  "assignments": [
+                    7622
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 7622,
+                      "name": "accounts",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 7695,
+                      "src": "805:30:46",
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                        "typeString": "struct Account.Info[]"
+                      },
+                      "typeName": {
+                        "baseType": {
+                          "contractScope": null,
+                          "id": 7620,
+                          "name": "Account.Info",
+                          "nodeType": "UserDefinedTypeName",
+                          "referencedDeclaration": 7719,
+                          "src": "805:12:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_Info_$7719_storage_ptr",
+                            "typeString": "struct Account.Info"
+                          }
+                        },
+                        "id": 7621,
+                        "length": null,
+                        "nodeType": "ArrayTypeName",
+                        "src": "805:14:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_storage_$dyn_storage_ptr",
+                          "typeString": "struct Account.Info[]"
+                        }
+                      },
+                      "value": null,
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 7628,
+                  "initialValue": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "hexValue": "31",
+                        "id": 7626,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "857:1:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_1_by_1",
+                          "typeString": "int_const 1"
+                        },
+                        "value": "1"
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_rational_1_by_1",
+                          "typeString": "int_const 1"
+                        }
+                      ],
+                      "id": 7625,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": true,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "838:18:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_objectcreation_pure$_t_uint256_$returns$_t_array$_t_struct$_Info_$7719_memory_$dyn_memory_$",
+                        "typeString": "function (uint256) pure returns (struct Account.Info memory[] memory)"
+                      },
+                      "typeName": {
+                        "baseType": {
+                          "contractScope": null,
+                          "id": 7623,
+                          "name": "Account.Info",
+                          "nodeType": "UserDefinedTypeName",
+                          "referencedDeclaration": 7719,
+                          "src": "842:12:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_Info_$7719_storage_ptr",
+                            "typeString": "struct Account.Info"
+                          }
+                        },
+                        "id": 7624,
+                        "length": null,
+                        "nodeType": "ArrayTypeName",
+                        "src": "842:14:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_storage_$dyn_storage_ptr",
+                          "typeString": "struct Account.Info[]"
+                        }
+                      }
+                    },
+                    "id": 7627,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": true,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "838:21:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory",
+                      "typeString": "struct Account.Info memory[] memory"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "805:54:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 7639,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "baseExpression": {
+                        "argumentTypes": null,
+                        "id": 7629,
+                        "name": "accounts",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7622,
+                        "src": "869:8:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                          "typeString": "struct Account.Info memory[] memory"
+                        }
+                      },
+                      "id": 7631,
+                      "indexExpression": {
+                        "argumentTypes": null,
+                        "hexValue": "30",
+                        "id": 7630,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "878:1:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_0_by_1",
+                          "typeString": "int_const 0"
+                        },
+                        "value": "0"
+                      },
+                      "isConstant": false,
+                      "isLValue": true,
+                      "isPure": false,
+                      "lValueRequested": true,
+                      "nodeType": "IndexAccess",
+                      "src": "869:11:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_Info_$7719_memory",
+                        "typeString": "struct Account.Info memory"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "arguments": [
+                        {
+                          "argumentTypes": null,
+                          "arguments": [
+                            {
+                              "argumentTypes": null,
+                              "id": 7635,
+                              "name": "this",
+                              "nodeType": "Identifier",
+                              "overloadedDeclarations": [],
+                              "referencedDeclaration": 9919,
+                              "src": "925:4:46",
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                "typeString": "contract DydxProtocol"
+                              }
+                            }
+                          ],
+                          "expression": {
+                            "argumentTypes": [
+                              {
+                                "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                "typeString": "contract DydxProtocol"
+                              }
+                            ],
+                            "id": 7634,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": true,
+                            "lValueRequested": false,
+                            "nodeType": "ElementaryTypeNameExpression",
+                            "src": "917:7:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_address_$",
+                              "typeString": "type(address)"
+                            },
+                            "typeName": "address"
+                          },
+                          "id": 7636,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "kind": "typeConversion",
+                          "lValueRequested": false,
+                          "names": [],
+                          "nodeType": "FunctionCall",
+                          "src": "917:13:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "30",
+                          "id": 7637,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "952:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          "value": "0"
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": [
+                          {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": null,
+                          "id": 7632,
+                          "name": "Account",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 7749,
+                          "src": "883:7:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_contract$_Account_$7749_$",
+                            "typeString": "type(library Account)"
+                          }
+                        },
+                        "id": 7633,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "lValueRequested": false,
+                        "memberName": "Info",
+                        "nodeType": "MemberAccess",
+                        "referencedDeclaration": 7719,
+                        "src": "883:12:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_struct$_Info_$7719_storage_ptr_$",
+                          "typeString": "type(struct Account.Info storage pointer)"
+                        }
+                      },
+                      "id": 7638,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "kind": "structConstructorCall",
+                      "lValueRequested": false,
+                      "names": [
+                        "owner",
+                        "number"
+                      ],
+                      "nodeType": "FunctionCall",
+                      "src": "883:81:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_Info_$7719_memory",
+                        "typeString": "struct Account.Info memory"
+                      }
+                    },
+                    "src": "869:95:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_struct$_Info_$7719_memory",
+                      "typeString": "struct Account.Info memory"
+                    }
+                  },
+                  "id": 7640,
+                  "nodeType": "ExpressionStatement",
+                  "src": "869:95:46"
+                },
+                {
+                  "assignments": [
+                    7645
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 7645,
+                      "name": "actions",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 7695,
+                      "src": "975:35:46",
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                        "typeString": "struct Actions.ActionArgs[]"
+                      },
+                      "typeName": {
+                        "baseType": {
+                          "contractScope": null,
+                          "id": 7643,
+                          "name": "Actions.ActionArgs",
+                          "nodeType": "UserDefinedTypeName",
+                          "referencedDeclaration": 7794,
+                          "src": "975:18:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_ActionArgs_$7794_storage_ptr",
+                            "typeString": "struct Actions.ActionArgs"
+                          }
+                        },
+                        "id": 7644,
+                        "length": null,
+                        "nodeType": "ArrayTypeName",
+                        "src": "975:20:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_storage_$dyn_storage_ptr",
+                          "typeString": "struct Actions.ActionArgs[]"
+                        }
+                      },
+                      "value": null,
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 7651,
+                  "initialValue": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "hexValue": "31",
+                        "id": 7649,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1038:1:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_1_by_1",
+                          "typeString": "int_const 1"
+                        },
+                        "value": "1"
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_rational_1_by_1",
+                          "typeString": "int_const 1"
+                        }
+                      ],
+                      "id": 7648,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": true,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "1013:24:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_objectcreation_pure$_t_uint256_$returns$_t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_$",
+                        "typeString": "function (uint256) pure returns (struct Actions.ActionArgs memory[] memory)"
+                      },
+                      "typeName": {
+                        "baseType": {
+                          "contractScope": null,
+                          "id": 7646,
+                          "name": "Actions.ActionArgs",
+                          "nodeType": "UserDefinedTypeName",
+                          "referencedDeclaration": 7794,
+                          "src": "1017:18:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_ActionArgs_$7794_storage_ptr",
+                            "typeString": "struct Actions.ActionArgs"
+                          }
+                        },
+                        "id": 7647,
+                        "length": null,
+                        "nodeType": "ArrayTypeName",
+                        "src": "1017:20:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_storage_$dyn_storage_ptr",
+                          "typeString": "struct Actions.ActionArgs[]"
+                        }
+                      }
+                    },
+                    "id": 7650,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": true,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1013:27:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory",
+                      "typeString": "struct Actions.ActionArgs memory[] memory"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "975:65:46"
+                },
+                {
+                  "assignments": [
+                    7655
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 7655,
+                      "name": "amount",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 7695,
+                      "src": "1050:31:46",
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_AssetAmount_$9196_memory_ptr",
+                        "typeString": "struct Types.AssetAmount"
+                      },
+                      "typeName": {
+                        "contractScope": null,
+                        "id": 7654,
+                        "name": "Types.AssetAmount",
+                        "nodeType": "UserDefinedTypeName",
+                        "referencedDeclaration": 9196,
+                        "src": "1050:17:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_struct$_AssetAmount_$9196_storage_ptr",
+                          "typeString": "struct Types.AssetAmount"
+                        }
+                      },
+                      "value": null,
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 7667,
+                  "initialValue": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "hexValue": "74727565",
+                        "id": 7658,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "bool",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1122:4:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_bool",
+                          "typeString": "bool"
+                        },
+                        "value": "true"
+                      },
+                      {
+                        "argumentTypes": null,
+                        "expression": {
+                          "argumentTypes": null,
+                          "expression": {
+                            "argumentTypes": null,
+                            "id": 7659,
+                            "name": "Types",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 9640,
+                            "src": "1154:5:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_contract$_Types_$9640_$",
+                              "typeString": "type(library Types)"
+                            }
+                          },
+                          "id": 7660,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "memberName": "AssetDenomination",
+                          "nodeType": "MemberAccess",
+                          "referencedDeclaration": 9184,
+                          "src": "1154:23:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_enum$_AssetDenomination_$9184_$",
+                            "typeString": "type(enum Types.AssetDenomination)"
+                          }
+                        },
+                        "id": 7661,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "lValueRequested": false,
+                        "memberName": "Wei",
+                        "nodeType": "MemberAccess",
+                        "referencedDeclaration": null,
+                        "src": "1154:27:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_enum$_AssetDenomination_$9184",
+                          "typeString": "enum Types.AssetDenomination"
+                        }
+                      },
+                      {
+                        "argumentTypes": null,
+                        "expression": {
+                          "argumentTypes": null,
+                          "expression": {
+                            "argumentTypes": null,
+                            "id": 7662,
+                            "name": "Types",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 9640,
+                            "src": "1200:5:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_contract$_Types_$9640_$",
+                              "typeString": "type(library Types)"
+                            }
+                          },
+                          "id": 7663,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "memberName": "AssetReference",
+                          "nodeType": "MemberAccess",
+                          "referencedDeclaration": 9187,
+                          "src": "1200:20:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_enum$_AssetReference_$9187_$",
+                            "typeString": "type(enum Types.AssetReference)"
+                          }
+                        },
+                        "id": 7664,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "lValueRequested": false,
+                        "memberName": "Delta",
+                        "nodeType": "MemberAccess",
+                        "referencedDeclaration": null,
+                        "src": "1200:26:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_enum$_AssetReference_$9187",
+                          "typeString": "enum Types.AssetReference"
+                        }
+                      },
+                      {
+                        "argumentTypes": null,
+                        "id": 7665,
+                        "name": "_amount",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7604,
+                        "src": "1247:7:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_uint256",
+                          "typeString": "uint256"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_bool",
+                          "typeString": "bool"
+                        },
+                        {
+                          "typeIdentifier": "t_enum$_AssetDenomination_$9184",
+                          "typeString": "enum Types.AssetDenomination"
+                        },
+                        {
+                          "typeIdentifier": "t_enum$_AssetReference_$9187",
+                          "typeString": "enum Types.AssetReference"
+                        },
+                        {
+                          "typeIdentifier": "t_uint256",
+                          "typeString": "uint256"
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 7656,
+                        "name": "Types",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 9640,
+                        "src": "1084:5:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_contract$_Types_$9640_$",
+                          "typeString": "type(library Types)"
+                        }
+                      },
+                      "id": 7657,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "AssetAmount",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 9196,
+                      "src": "1084:17:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_type$_t_struct$_AssetAmount_$9196_storage_ptr_$",
+                        "typeString": "type(struct Types.AssetAmount storage pointer)"
+                      }
+                    },
+                    "id": 7666,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "structConstructorCall",
+                    "lValueRequested": false,
+                    "names": [
+                      "sign",
+                      "denomination",
+                      "ref",
+                      "value"
+                    ],
+                    "nodeType": "FunctionCall",
+                    "src": "1084:181:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_struct$_AssetAmount_$9196_memory",
+                      "typeString": "struct Types.AssetAmount memory"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "1050:215:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 7686,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "baseExpression": {
+                        "argumentTypes": null,
+                        "id": 7668,
+                        "name": "actions",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7645,
+                        "src": "1276:7:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                          "typeString": "struct Actions.ActionArgs memory[] memory"
+                        }
+                      },
+                      "id": 7670,
+                      "indexExpression": {
+                        "argumentTypes": null,
+                        "hexValue": "30",
+                        "id": 7669,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1284:1:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_0_by_1",
+                          "typeString": "int_const 0"
+                        },
+                        "value": "0"
+                      },
+                      "isConstant": false,
+                      "isLValue": true,
+                      "isPure": false,
+                      "lValueRequested": true,
+                      "nodeType": "IndexAccess",
+                      "src": "1276:10:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_ActionArgs_$7794_memory",
+                        "typeString": "struct Actions.ActionArgs memory"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "arguments": [
+                        {
+                          "argumentTypes": null,
+                          "expression": {
+                            "argumentTypes": null,
+                            "expression": {
+                              "argumentTypes": null,
+                              "id": 7673,
+                              "name": "Actions",
+                              "nodeType": "Identifier",
+                              "overloadedDeclarations": [],
+                              "referencedDeclaration": 8290,
+                              "src": "1334:7:46",
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_type$_t_contract$_Actions_$8290_$",
+                                "typeString": "type(library Actions)"
+                              }
+                            },
+                            "id": 7674,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": false,
+                            "lValueRequested": false,
+                            "memberName": "ActionType",
+                            "nodeType": "MemberAccess",
+                            "referencedDeclaration": 7769,
+                            "src": "1334:18:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_enum$_ActionType_$7769_$",
+                              "typeString": "type(enum Actions.ActionType)"
+                            }
+                          },
+                          "id": 7675,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "memberName": "Deposit",
+                          "nodeType": "MemberAccess",
+                          "referencedDeclaration": null,
+                          "src": "1334:26:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_enum$_ActionType_$7769",
+                            "typeString": "enum Actions.ActionType"
+                          }
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "30",
+                          "id": 7676,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1385:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          "value": "0"
+                        },
+                        {
+                          "argumentTypes": null,
+                          "id": 7677,
+                          "name": "amount",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 7655,
+                          "src": "1408:6:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_AssetAmount_$9196_memory_ptr",
+                            "typeString": "struct Types.AssetAmount memory"
+                          }
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "31",
+                          "id": 7678,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1445:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_1_by_1",
+                            "typeString": "int_const 1"
+                          },
+                          "value": "1"
+                        },
+                        {
+                          "argumentTypes": null,
+                          "arguments": [
+                            {
+                              "argumentTypes": null,
+                              "id": 7680,
+                              "name": "this",
+                              "nodeType": "Identifier",
+                              "overloadedDeclarations": [],
+                              "referencedDeclaration": 9919,
+                              "src": "1498:4:46",
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                "typeString": "contract DydxProtocol"
+                              }
+                            }
+                          ],
+                          "expression": {
+                            "argumentTypes": [
+                              {
+                                "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                "typeString": "contract DydxProtocol"
+                              }
+                            ],
+                            "id": 7679,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": true,
+                            "lValueRequested": false,
+                            "nodeType": "ElementaryTypeNameExpression",
+                            "src": "1490:7:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_address_$",
+                              "typeString": "type(address)"
+                            },
+                            "typeName": "address"
+                          },
+                          "id": 7681,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "kind": "typeConversion",
+                          "lValueRequested": false,
+                          "names": [],
+                          "nodeType": "FunctionCall",
+                          "src": "1490:13:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "30",
+                          "id": 7682,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1536:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          "value": "0"
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "30",
+                          "id": 7683,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1578:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          "value": "0"
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "",
+                          "id": 7684,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "string",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1610:2:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_stringliteral_c5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470",
+                            "typeString": "literal_string \"\""
+                          },
+                          "value": ""
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": [
+                          {
+                            "typeIdentifier": "t_enum$_ActionType_$7769",
+                            "typeString": "enum Actions.ActionType"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          {
+                            "typeIdentifier": "t_struct$_AssetAmount_$9196_memory_ptr",
+                            "typeString": "struct Types.AssetAmount memory"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_1_by_1",
+                            "typeString": "int_const 1"
+                          },
+                          {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          {
+                            "typeIdentifier": "t_stringliteral_c5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470",
+                            "typeString": "literal_string \"\""
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": null,
+                          "id": 7671,
+                          "name": "Actions",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 8290,
+                          "src": "1289:7:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_contract$_Actions_$8290_$",
+                            "typeString": "type(library Actions)"
+                          }
+                        },
+                        "id": 7672,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "lValueRequested": false,
+                        "memberName": "ActionArgs",
+                        "nodeType": "MemberAccess",
+                        "referencedDeclaration": 7794,
+                        "src": "1289:18:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_struct$_ActionArgs_$7794_storage_ptr_$",
+                          "typeString": "type(struct Actions.ActionArgs storage pointer)"
+                        }
+                      },
+                      "id": 7685,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "kind": "structConstructorCall",
+                      "lValueRequested": false,
+                      "names": [
+                        "actionType",
+                        "accountId",
+                        "amount",
+                        "primaryMarketId",
+                        "otherAddress",
+                        "secondaryMarketId",
+                        "otherAccountId",
+                        "data"
+                      ],
+                      "nodeType": "FunctionCall",
+                      "src": "1289:345:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_ActionArgs_$7794_memory",
+                        "typeString": "struct Actions.ActionArgs memory"
+                      }
+                    },
+                    "src": "1276:358:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_struct$_ActionArgs_$7794_memory",
+                      "typeString": "struct Actions.ActionArgs memory"
+                    }
+                  },
+                  "id": 7687,
+                  "nodeType": "ExpressionStatement",
+                  "src": "1276:358:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "id": 7691,
+                        "name": "accounts",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7622,
+                        "src": "1664:8:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                          "typeString": "struct Account.Info memory[] memory"
+                        }
+                      },
+                      {
+                        "argumentTypes": null,
+                        "id": 7692,
+                        "name": "actions",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7645,
+                        "src": "1674:7:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                          "typeString": "struct Actions.ActionArgs memory[] memory"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                          "typeString": "struct Account.Info memory[] memory"
+                        },
+                        {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                          "typeString": "struct Actions.ActionArgs memory[] memory"
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 7688,
+                        "name": "soloMargin",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7566,
+                        "src": "1645:10:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                          "typeString": "contract ISoloMargin"
+                        }
+                      },
+                      "id": 7690,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "operate",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 7561,
+                      "src": "1645:18:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr_$_t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr_$returns$__$",
+                        "typeString": "function (struct Account.Info memory[] memory,struct Actions.ActionArgs memory[] memory) external"
+                      }
+                    },
+                    "id": 7693,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1645:37:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 7694,
+                  "nodeType": "ExpressionStatement",
+                  "src": "1645:37:46"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 7696,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "deposit",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 7605,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 7602,
+                  "name": "_user",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7696,
+                  "src": "692:13:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 7601,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "692:7:46",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 7604,
+                  "name": "_amount",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7696,
+                  "src": "707:12:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_uint256",
+                    "typeString": "uint256"
+                  },
+                  "typeName": {
+                    "id": 7603,
+                    "name": "uint",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "707:4:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_uint256",
+                      "typeString": "uint256"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "691:29:46"
+            },
+            "returnParameters": {
+              "id": 7606,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "728:0:46"
+            },
+            "scope": 7705,
+            "src": "675:1014:46",
+            "stateMutability": "nonpayable",
+            "superFunction": 7509,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 7703,
+              "nodeType": "Block",
+              "src": "1749:8:46",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 7704,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "withdraw",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 7701,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 7698,
+                  "name": "_user",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7704,
+                  "src": "1713:13:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 7697,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "1713:7:46",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 7700,
+                  "name": "_amount",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7704,
+                  "src": "1728:12:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_uint256",
+                    "typeString": "uint256"
+                  },
+                  "typeName": {
+                    "id": 7699,
+                    "name": "uint",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "1728:4:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_uint256",
+                      "typeString": "uint256"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "1712:29:46"
+            },
+            "returnParameters": {
+              "id": 7702,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "1749:0:46"
+            },
+            "scope": 7705,
+            "src": "1695:62:46",
+            "stateMutability": "nonpayable",
+            "superFunction": 7516,
+            "visibility": "public"
+          }
+        ],
+        "scope": 7706,
+        "src": "360:1399:46"
+      }
+    ],
+    "src": "0:1760:46"
+  },
+  "legacyAST": {
+    "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/DydxProtocol.sol",
+    "exportedSymbols": {
+      "DydxProtocol": [
+        7705
+      ],
+      "ISoloMargin": [
+        7562
+      ]
+    },
+    "id": 7706,
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 7546,
+        "literals": [
+          "solidity",
+          "^",
+          "0.5",
+          ".0"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "0:23:46"
+      },
+      {
+        "id": 7547,
+        "literals": [
+          "experimental",
+          "ABIEncoderV2"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "24:33:46"
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/ProtocolInterface.sol",
+        "file": "../ProtocolInterface.sol",
+        "id": 7548,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 7518,
+        "src": "59:34:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Actions.sol",
+        "file": "./lib/Actions.sol",
+        "id": 7549,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 8291,
+        "src": "94:27:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Account.sol",
+        "file": "./lib/Account.sol",
+        "id": 7550,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 7750,
+        "src": "122:27:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/savings/dydx/lib/Types.sol",
+        "file": "./lib/Types.sol",
+        "id": 7551,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 9641,
+        "src": "150:25:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "absolutePath": "/Users/nikolaklipa/Decenter/defisaver/cdpsaver-contracts/contracts/interfaces/ERC20.sol",
+        "file": "../../interfaces/ERC20.sol",
+        "id": 7552,
+        "nodeType": "ImportDirective",
+        "scope": 7706,
+        "sourceUnit": 6731,
+        "src": "176:36:46",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "baseContracts": [],
+        "contractDependencies": [],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": false,
+        "id": 7562,
+        "linearizedBaseContracts": [
+          7562
+        ],
+        "name": "ISoloMargin",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "body": null,
+            "documentation": null,
+            "id": 7561,
+            "implemented": false,
+            "kind": "function",
+            "modifiers": [],
+            "name": "operate",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 7559,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 7555,
+                  "name": "accounts",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7561,
+                  "src": "267:30:46",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                    "typeString": "struct Account.Info[]"
+                  },
+                  "typeName": {
+                    "baseType": {
+                      "contractScope": null,
+                      "id": 7553,
+                      "name": "Account.Info",
+                      "nodeType": "UserDefinedTypeName",
+                      "referencedDeclaration": 7719,
+                      "src": "267:12:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_Info_$7719_storage_ptr",
+                        "typeString": "struct Account.Info"
+                      }
+                    },
+                    "id": 7554,
+                    "length": null,
+                    "nodeType": "ArrayTypeName",
+                    "src": "267:14:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_Info_$7719_storage_$dyn_storage_ptr",
+                      "typeString": "struct Account.Info[]"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 7558,
+                  "name": "actions",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7561,
+                  "src": "307:35:46",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                    "typeString": "struct Actions.ActionArgs[]"
+                  },
+                  "typeName": {
+                    "baseType": {
+                      "contractScope": null,
+                      "id": 7556,
+                      "name": "Actions.ActionArgs",
+                      "nodeType": "UserDefinedTypeName",
+                      "referencedDeclaration": 7794,
+                      "src": "307:18:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_ActionArgs_$7794_storage_ptr",
+                        "typeString": "struct Actions.ActionArgs"
+                      }
+                    },
+                    "id": 7557,
+                    "length": null,
+                    "nodeType": "ArrayTypeName",
+                    "src": "307:20:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_storage_$dyn_storage_ptr",
+                      "typeString": "struct Actions.ActionArgs[]"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "257:91:46"
+            },
+            "returnParameters": {
+              "id": 7560,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "355:0:46"
+            },
+            "scope": 7562,
+            "src": "241:115:46",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          }
+        ],
+        "scope": 7706,
+        "src": "214:144:46"
+      },
+      {
+        "baseContracts": [
+          {
+            "arguments": null,
+            "baseName": {
+              "contractScope": null,
+              "id": 7563,
+              "name": "ProtocolInterface",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 7517,
+              "src": "385:17:46",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_ProtocolInterface_$7517",
+                "typeString": "contract ProtocolInterface"
+              }
+            },
+            "id": 7564,
+            "nodeType": "InheritanceSpecifier",
+            "src": "385:17:46"
+          }
+        ],
+        "contractDependencies": [
+          7517
+        ],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": true,
+        "id": 7705,
+        "linearizedBaseContracts": [
+          7705,
+          7517
+        ],
+        "name": "DydxProtocol",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "constant": false,
+            "id": 7566,
+            "name": "soloMargin",
+            "nodeType": "VariableDeclaration",
+            "scope": 7705,
+            "src": "410:29:46",
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+              "typeString": "contract ISoloMargin"
+            },
+            "typeName": {
+              "contractScope": null,
+              "id": 7565,
+              "name": "ISoloMargin",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 7562,
+              "src": "410:11:46",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                "typeString": "contract ISoloMargin"
+              }
+            },
+            "value": null,
+            "visibility": "public"
+          },
+          {
+            "constant": false,
+            "id": 7568,
+            "name": "dai",
+            "nodeType": "VariableDeclaration",
+            "scope": 7705,
+            "src": "445:16:46",
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_contract$_ERC20_$6730",
+              "typeString": "contract ERC20"
+            },
+            "typeName": {
+              "contractScope": null,
+              "id": 7567,
+              "name": "ERC20",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 6730,
+              "src": "445:5:46",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_ERC20_$6730",
+                "typeString": "contract ERC20"
+              }
+            },
+            "value": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 7599,
+              "nodeType": "Block",
+              "src": "529:140:46",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 7579,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "id": 7575,
+                      "name": "soloMargin",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 7566,
+                      "src": "539:10:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                        "typeString": "contract ISoloMargin"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "arguments": [
+                        {
+                          "argumentTypes": null,
+                          "id": 7577,
+                          "name": "_soloMargin",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 7570,
+                          "src": "564:11:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": [
+                          {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        ],
+                        "id": 7576,
+                        "name": "ISoloMargin",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7562,
+                        "src": "552:11:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_contract$_ISoloMargin_$7562_$",
+                          "typeString": "type(contract ISoloMargin)"
+                        }
+                      },
+                      "id": 7578,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "kind": "typeConversion",
+                      "lValueRequested": false,
+                      "names": [],
+                      "nodeType": "FunctionCall",
+                      "src": "552:24:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                        "typeString": "contract ISoloMargin"
+                      }
+                    },
+                    "src": "539:37:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                      "typeString": "contract ISoloMargin"
+                    }
+                  },
+                  "id": 7580,
+                  "nodeType": "ExpressionStatement",
+                  "src": "539:37:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 7585,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "id": 7581,
+                      "name": "dai",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 7568,
+                      "src": "586:3:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_ERC20_$6730",
+                        "typeString": "contract ERC20"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "arguments": [
+                        {
+                          "argumentTypes": null,
+                          "id": 7583,
+                          "name": "_daiAddress",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 7572,
+                          "src": "598:11:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": [
+                          {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        ],
+                        "id": 7582,
+                        "name": "ERC20",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 6730,
+                        "src": "592:5:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_contract$_ERC20_$6730_$",
+                          "typeString": "type(contract ERC20)"
+                        }
+                      },
+                      "id": 7584,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "kind": "typeConversion",
+                      "lValueRequested": false,
+                      "names": [],
+                      "nodeType": "FunctionCall",
+                      "src": "592:18:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_contract$_ERC20_$6730",
+                        "typeString": "contract ERC20"
+                      }
+                    },
+                    "src": "586:24:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_contract$_ERC20_$6730",
+                      "typeString": "contract ERC20"
+                    }
+                  },
+                  "id": 7586,
+                  "nodeType": "ExpressionStatement",
+                  "src": "586:24:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "arguments": [
+                          {
+                            "argumentTypes": null,
+                            "id": 7591,
+                            "name": "soloMargin",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 7566,
+                            "src": "640:10:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                              "typeString": "contract ISoloMargin"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                              "typeString": "contract ISoloMargin"
+                            }
+                          ],
+                          "id": 7590,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "632:7:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_address_$",
+                            "typeString": "type(address)"
+                          },
+                          "typeName": "address"
+                        },
+                        "id": 7592,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "632:19:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        }
+                      },
+                      {
+                        "argumentTypes": null,
+                        "arguments": [
+                          {
+                            "argumentTypes": null,
+                            "id": 7595,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": true,
+                            "lValueRequested": false,
+                            "nodeType": "UnaryOperation",
+                            "operator": "-",
+                            "prefix": true,
+                            "src": "658:2:46",
+                            "subExpression": {
+                              "argumentTypes": null,
+                              "hexValue": "31",
+                              "id": 7594,
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": true,
+                              "kind": "number",
+                              "lValueRequested": false,
+                              "nodeType": "Literal",
+                              "src": "659:1:46",
+                              "subdenomination": null,
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_rational_1_by_1",
+                                "typeString": "int_const 1"
+                              },
+                              "value": "1"
+                            },
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_rational_minus_1_by_1",
+                              "typeString": "int_const -1"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_rational_minus_1_by_1",
+                              "typeString": "int_const -1"
+                            }
+                          ],
+                          "id": 7593,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "nodeType": "ElementaryTypeNameExpression",
+                          "src": "653:4:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_uint256_$",
+                            "typeString": "type(uint256)"
+                          },
+                          "typeName": "uint"
+                        },
+                        "id": 7596,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "typeConversion",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "653:8:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_uint256",
+                          "typeString": "uint256"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address",
+                          "typeString": "address"
+                        },
+                        {
+                          "typeIdentifier": "t_uint256",
+                          "typeString": "uint256"
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 7587,
+                        "name": "dai",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7568,
+                        "src": "620:3:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_ERC20_$6730",
+                          "typeString": "contract ERC20"
+                        }
+                      },
+                      "id": 7589,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "approve",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 6707,
+                      "src": "620:11:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_address_$_t_uint256_$returns$_t_bool_$",
+                        "typeString": "function (address,uint256) external returns (bool)"
+                      }
+                    },
+                    "id": 7597,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "620:42:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_bool",
+                      "typeString": "bool"
+                    }
+                  },
+                  "id": 7598,
+                  "nodeType": "ExpressionStatement",
+                  "src": "620:42:46"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 7600,
+            "implemented": true,
+            "kind": "constructor",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 7573,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 7570,
+                  "name": "_soloMargin",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7600,
+                  "src": "480:19:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 7569,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "480:7:46",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 7572,
+                  "name": "_daiAddress",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7600,
+                  "src": "501:19:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 7571,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "501:7:46",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "479:42:46"
+            },
+            "returnParameters": {
+              "id": 7574,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "529:0:46"
+            },
+            "scope": 7705,
+            "src": "468:201:46",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 7695,
+              "nodeType": "Block",
+              "src": "728:961:46",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "arguments": [
+                          {
+                            "argumentTypes": null,
+                            "id": 7610,
+                            "name": "_user",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 7602,
+                            "src": "763:5:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_address",
+                              "typeString": "address"
+                            }
+                          },
+                          {
+                            "argumentTypes": null,
+                            "arguments": [
+                              {
+                                "argumentTypes": null,
+                                "id": 7612,
+                                "name": "this",
+                                "nodeType": "Identifier",
+                                "overloadedDeclarations": [],
+                                "referencedDeclaration": 9919,
+                                "src": "778:4:46",
+                                "typeDescriptions": {
+                                  "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                  "typeString": "contract DydxProtocol"
+                                }
+                              }
+                            ],
+                            "expression": {
+                              "argumentTypes": [
+                                {
+                                  "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                  "typeString": "contract DydxProtocol"
+                                }
+                              ],
+                              "id": 7611,
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": true,
+                              "lValueRequested": false,
+                              "nodeType": "ElementaryTypeNameExpression",
+                              "src": "770:7:46",
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_type$_t_address_$",
+                                "typeString": "type(address)"
+                              },
+                              "typeName": "address"
+                            },
+                            "id": 7613,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": false,
+                            "kind": "typeConversion",
+                            "lValueRequested": false,
+                            "names": [],
+                            "nodeType": "FunctionCall",
+                            "src": "770:13:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_address",
+                              "typeString": "address"
+                            }
+                          },
+                          {
+                            "argumentTypes": null,
+                            "id": 7614,
+                            "name": "_amount",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 7604,
+                            "src": "785:7:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_uint256",
+                              "typeString": "uint256"
+                            }
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": [
+                            {
+                              "typeIdentifier": "t_address",
+                              "typeString": "address"
+                            },
+                            {
+                              "typeIdentifier": "t_address",
+                              "typeString": "address"
+                            },
+                            {
+                              "typeIdentifier": "t_uint256",
+                              "typeString": "uint256"
+                            }
+                          ],
+                          "expression": {
+                            "argumentTypes": null,
+                            "id": 7608,
+                            "name": "dai",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 7568,
+                            "src": "746:3:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_contract$_ERC20_$6730",
+                              "typeString": "contract ERC20"
+                            }
+                          },
+                          "id": 7609,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "memberName": "transferFrom",
+                          "nodeType": "MemberAccess",
+                          "referencedDeclaration": 6698,
+                          "src": "746:16:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_function_external_nonpayable$_t_address_$_t_address_$_t_uint256_$returns$_t_bool_$",
+                            "typeString": "function (address,address,uint256) external returns (bool)"
+                          }
+                        },
+                        "id": 7615,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "kind": "functionCall",
+                        "lValueRequested": false,
+                        "names": [],
+                        "nodeType": "FunctionCall",
+                        "src": "746:47:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_bool",
+                          "typeString": "bool"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_bool",
+                          "typeString": "bool"
+                        }
+                      ],
+                      "id": 7607,
+                      "name": "require",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [
+                        9786,
+                        9787
+                      ],
+                      "referencedDeclaration": 9786,
+                      "src": "738:7:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
+                        "typeString": "function (bool) pure"
+                      }
+                    },
+                    "id": 7616,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "738:56:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 7617,
+                  "nodeType": "ExpressionStatement",
+                  "src": "738:56:46"
+                },
+                {
+                  "assignments": [
+                    7622
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 7622,
+                      "name": "accounts",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 7695,
+                      "src": "805:30:46",
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                        "typeString": "struct Account.Info[]"
+                      },
+                      "typeName": {
+                        "baseType": {
+                          "contractScope": null,
+                          "id": 7620,
+                          "name": "Account.Info",
+                          "nodeType": "UserDefinedTypeName",
+                          "referencedDeclaration": 7719,
+                          "src": "805:12:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_Info_$7719_storage_ptr",
+                            "typeString": "struct Account.Info"
+                          }
+                        },
+                        "id": 7621,
+                        "length": null,
+                        "nodeType": "ArrayTypeName",
+                        "src": "805:14:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_storage_$dyn_storage_ptr",
+                          "typeString": "struct Account.Info[]"
+                        }
+                      },
+                      "value": null,
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 7628,
+                  "initialValue": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "hexValue": "31",
+                        "id": 7626,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "857:1:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_1_by_1",
+                          "typeString": "int_const 1"
+                        },
+                        "value": "1"
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_rational_1_by_1",
+                          "typeString": "int_const 1"
+                        }
+                      ],
+                      "id": 7625,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": true,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "838:18:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_objectcreation_pure$_t_uint256_$returns$_t_array$_t_struct$_Info_$7719_memory_$dyn_memory_$",
+                        "typeString": "function (uint256) pure returns (struct Account.Info memory[] memory)"
+                      },
+                      "typeName": {
+                        "baseType": {
+                          "contractScope": null,
+                          "id": 7623,
+                          "name": "Account.Info",
+                          "nodeType": "UserDefinedTypeName",
+                          "referencedDeclaration": 7719,
+                          "src": "842:12:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_Info_$7719_storage_ptr",
+                            "typeString": "struct Account.Info"
+                          }
+                        },
+                        "id": 7624,
+                        "length": null,
+                        "nodeType": "ArrayTypeName",
+                        "src": "842:14:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_storage_$dyn_storage_ptr",
+                          "typeString": "struct Account.Info[]"
+                        }
+                      }
+                    },
+                    "id": 7627,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": true,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "838:21:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory",
+                      "typeString": "struct Account.Info memory[] memory"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "805:54:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 7639,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "baseExpression": {
+                        "argumentTypes": null,
+                        "id": 7629,
+                        "name": "accounts",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7622,
+                        "src": "869:8:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                          "typeString": "struct Account.Info memory[] memory"
+                        }
+                      },
+                      "id": 7631,
+                      "indexExpression": {
+                        "argumentTypes": null,
+                        "hexValue": "30",
+                        "id": 7630,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "878:1:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_0_by_1",
+                          "typeString": "int_const 0"
+                        },
+                        "value": "0"
+                      },
+                      "isConstant": false,
+                      "isLValue": true,
+                      "isPure": false,
+                      "lValueRequested": true,
+                      "nodeType": "IndexAccess",
+                      "src": "869:11:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_Info_$7719_memory",
+                        "typeString": "struct Account.Info memory"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "arguments": [
+                        {
+                          "argumentTypes": null,
+                          "arguments": [
+                            {
+                              "argumentTypes": null,
+                              "id": 7635,
+                              "name": "this",
+                              "nodeType": "Identifier",
+                              "overloadedDeclarations": [],
+                              "referencedDeclaration": 9919,
+                              "src": "925:4:46",
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                "typeString": "contract DydxProtocol"
+                              }
+                            }
+                          ],
+                          "expression": {
+                            "argumentTypes": [
+                              {
+                                "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                "typeString": "contract DydxProtocol"
+                              }
+                            ],
+                            "id": 7634,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": true,
+                            "lValueRequested": false,
+                            "nodeType": "ElementaryTypeNameExpression",
+                            "src": "917:7:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_address_$",
+                              "typeString": "type(address)"
+                            },
+                            "typeName": "address"
+                          },
+                          "id": 7636,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "kind": "typeConversion",
+                          "lValueRequested": false,
+                          "names": [],
+                          "nodeType": "FunctionCall",
+                          "src": "917:13:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "30",
+                          "id": 7637,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "952:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          "value": "0"
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": [
+                          {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": null,
+                          "id": 7632,
+                          "name": "Account",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 7749,
+                          "src": "883:7:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_contract$_Account_$7749_$",
+                            "typeString": "type(library Account)"
+                          }
+                        },
+                        "id": 7633,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "lValueRequested": false,
+                        "memberName": "Info",
+                        "nodeType": "MemberAccess",
+                        "referencedDeclaration": 7719,
+                        "src": "883:12:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_struct$_Info_$7719_storage_ptr_$",
+                          "typeString": "type(struct Account.Info storage pointer)"
+                        }
+                      },
+                      "id": 7638,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "kind": "structConstructorCall",
+                      "lValueRequested": false,
+                      "names": [
+                        "owner",
+                        "number"
+                      ],
+                      "nodeType": "FunctionCall",
+                      "src": "883:81:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_Info_$7719_memory",
+                        "typeString": "struct Account.Info memory"
+                      }
+                    },
+                    "src": "869:95:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_struct$_Info_$7719_memory",
+                      "typeString": "struct Account.Info memory"
+                    }
+                  },
+                  "id": 7640,
+                  "nodeType": "ExpressionStatement",
+                  "src": "869:95:46"
+                },
+                {
+                  "assignments": [
+                    7645
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 7645,
+                      "name": "actions",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 7695,
+                      "src": "975:35:46",
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                        "typeString": "struct Actions.ActionArgs[]"
+                      },
+                      "typeName": {
+                        "baseType": {
+                          "contractScope": null,
+                          "id": 7643,
+                          "name": "Actions.ActionArgs",
+                          "nodeType": "UserDefinedTypeName",
+                          "referencedDeclaration": 7794,
+                          "src": "975:18:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_ActionArgs_$7794_storage_ptr",
+                            "typeString": "struct Actions.ActionArgs"
+                          }
+                        },
+                        "id": 7644,
+                        "length": null,
+                        "nodeType": "ArrayTypeName",
+                        "src": "975:20:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_storage_$dyn_storage_ptr",
+                          "typeString": "struct Actions.ActionArgs[]"
+                        }
+                      },
+                      "value": null,
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 7651,
+                  "initialValue": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "hexValue": "31",
+                        "id": 7649,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1038:1:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_1_by_1",
+                          "typeString": "int_const 1"
+                        },
+                        "value": "1"
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_rational_1_by_1",
+                          "typeString": "int_const 1"
+                        }
+                      ],
+                      "id": 7648,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": true,
+                      "lValueRequested": false,
+                      "nodeType": "NewExpression",
+                      "src": "1013:24:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_objectcreation_pure$_t_uint256_$returns$_t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_$",
+                        "typeString": "function (uint256) pure returns (struct Actions.ActionArgs memory[] memory)"
+                      },
+                      "typeName": {
+                        "baseType": {
+                          "contractScope": null,
+                          "id": 7646,
+                          "name": "Actions.ActionArgs",
+                          "nodeType": "UserDefinedTypeName",
+                          "referencedDeclaration": 7794,
+                          "src": "1017:18:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_ActionArgs_$7794_storage_ptr",
+                            "typeString": "struct Actions.ActionArgs"
+                          }
+                        },
+                        "id": 7647,
+                        "length": null,
+                        "nodeType": "ArrayTypeName",
+                        "src": "1017:20:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_storage_$dyn_storage_ptr",
+                          "typeString": "struct Actions.ActionArgs[]"
+                        }
+                      }
+                    },
+                    "id": 7650,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": true,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1013:27:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory",
+                      "typeString": "struct Actions.ActionArgs memory[] memory"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "975:65:46"
+                },
+                {
+                  "assignments": [
+                    7655
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 7655,
+                      "name": "amount",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 7695,
+                      "src": "1050:31:46",
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_AssetAmount_$9196_memory_ptr",
+                        "typeString": "struct Types.AssetAmount"
+                      },
+                      "typeName": {
+                        "contractScope": null,
+                        "id": 7654,
+                        "name": "Types.AssetAmount",
+                        "nodeType": "UserDefinedTypeName",
+                        "referencedDeclaration": 9196,
+                        "src": "1050:17:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_struct$_AssetAmount_$9196_storage_ptr",
+                          "typeString": "struct Types.AssetAmount"
+                        }
+                      },
+                      "value": null,
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 7667,
+                  "initialValue": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "hexValue": "74727565",
+                        "id": 7658,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "bool",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1122:4:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_bool",
+                          "typeString": "bool"
+                        },
+                        "value": "true"
+                      },
+                      {
+                        "argumentTypes": null,
+                        "expression": {
+                          "argumentTypes": null,
+                          "expression": {
+                            "argumentTypes": null,
+                            "id": 7659,
+                            "name": "Types",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 9640,
+                            "src": "1154:5:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_contract$_Types_$9640_$",
+                              "typeString": "type(library Types)"
+                            }
+                          },
+                          "id": 7660,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "memberName": "AssetDenomination",
+                          "nodeType": "MemberAccess",
+                          "referencedDeclaration": 9184,
+                          "src": "1154:23:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_enum$_AssetDenomination_$9184_$",
+                            "typeString": "type(enum Types.AssetDenomination)"
+                          }
+                        },
+                        "id": 7661,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "lValueRequested": false,
+                        "memberName": "Wei",
+                        "nodeType": "MemberAccess",
+                        "referencedDeclaration": null,
+                        "src": "1154:27:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_enum$_AssetDenomination_$9184",
+                          "typeString": "enum Types.AssetDenomination"
+                        }
+                      },
+                      {
+                        "argumentTypes": null,
+                        "expression": {
+                          "argumentTypes": null,
+                          "expression": {
+                            "argumentTypes": null,
+                            "id": 7662,
+                            "name": "Types",
+                            "nodeType": "Identifier",
+                            "overloadedDeclarations": [],
+                            "referencedDeclaration": 9640,
+                            "src": "1200:5:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_contract$_Types_$9640_$",
+                              "typeString": "type(library Types)"
+                            }
+                          },
+                          "id": 7663,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "memberName": "AssetReference",
+                          "nodeType": "MemberAccess",
+                          "referencedDeclaration": 9187,
+                          "src": "1200:20:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_enum$_AssetReference_$9187_$",
+                            "typeString": "type(enum Types.AssetReference)"
+                          }
+                        },
+                        "id": 7664,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "lValueRequested": false,
+                        "memberName": "Delta",
+                        "nodeType": "MemberAccess",
+                        "referencedDeclaration": null,
+                        "src": "1200:26:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_enum$_AssetReference_$9187",
+                          "typeString": "enum Types.AssetReference"
+                        }
+                      },
+                      {
+                        "argumentTypes": null,
+                        "id": 7665,
+                        "name": "_amount",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7604,
+                        "src": "1247:7:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_uint256",
+                          "typeString": "uint256"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_bool",
+                          "typeString": "bool"
+                        },
+                        {
+                          "typeIdentifier": "t_enum$_AssetDenomination_$9184",
+                          "typeString": "enum Types.AssetDenomination"
+                        },
+                        {
+                          "typeIdentifier": "t_enum$_AssetReference_$9187",
+                          "typeString": "enum Types.AssetReference"
+                        },
+                        {
+                          "typeIdentifier": "t_uint256",
+                          "typeString": "uint256"
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 7656,
+                        "name": "Types",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 9640,
+                        "src": "1084:5:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_contract$_Types_$9640_$",
+                          "typeString": "type(library Types)"
+                        }
+                      },
+                      "id": 7657,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "AssetAmount",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 9196,
+                      "src": "1084:17:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_type$_t_struct$_AssetAmount_$9196_storage_ptr_$",
+                        "typeString": "type(struct Types.AssetAmount storage pointer)"
+                      }
+                    },
+                    "id": 7666,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "structConstructorCall",
+                    "lValueRequested": false,
+                    "names": [
+                      "sign",
+                      "denomination",
+                      "ref",
+                      "value"
+                    ],
+                    "nodeType": "FunctionCall",
+                    "src": "1084:181:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_struct$_AssetAmount_$9196_memory",
+                      "typeString": "struct Types.AssetAmount memory"
+                    }
+                  },
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "1050:215:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 7686,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "baseExpression": {
+                        "argumentTypes": null,
+                        "id": 7668,
+                        "name": "actions",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7645,
+                        "src": "1276:7:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                          "typeString": "struct Actions.ActionArgs memory[] memory"
+                        }
+                      },
+                      "id": 7670,
+                      "indexExpression": {
+                        "argumentTypes": null,
+                        "hexValue": "30",
+                        "id": 7669,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": true,
+                        "kind": "number",
+                        "lValueRequested": false,
+                        "nodeType": "Literal",
+                        "src": "1284:1:46",
+                        "subdenomination": null,
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_rational_0_by_1",
+                          "typeString": "int_const 0"
+                        },
+                        "value": "0"
+                      },
+                      "isConstant": false,
+                      "isLValue": true,
+                      "isPure": false,
+                      "lValueRequested": true,
+                      "nodeType": "IndexAccess",
+                      "src": "1276:10:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_ActionArgs_$7794_memory",
+                        "typeString": "struct Actions.ActionArgs memory"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "arguments": [
+                        {
+                          "argumentTypes": null,
+                          "expression": {
+                            "argumentTypes": null,
+                            "expression": {
+                              "argumentTypes": null,
+                              "id": 7673,
+                              "name": "Actions",
+                              "nodeType": "Identifier",
+                              "overloadedDeclarations": [],
+                              "referencedDeclaration": 8290,
+                              "src": "1334:7:46",
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_type$_t_contract$_Actions_$8290_$",
+                                "typeString": "type(library Actions)"
+                              }
+                            },
+                            "id": 7674,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": false,
+                            "lValueRequested": false,
+                            "memberName": "ActionType",
+                            "nodeType": "MemberAccess",
+                            "referencedDeclaration": 7769,
+                            "src": "1334:18:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_enum$_ActionType_$7769_$",
+                              "typeString": "type(enum Actions.ActionType)"
+                            }
+                          },
+                          "id": 7675,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "memberName": "Deposit",
+                          "nodeType": "MemberAccess",
+                          "referencedDeclaration": null,
+                          "src": "1334:26:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_enum$_ActionType_$7769",
+                            "typeString": "enum Actions.ActionType"
+                          }
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "30",
+                          "id": 7676,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1385:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          "value": "0"
+                        },
+                        {
+                          "argumentTypes": null,
+                          "id": 7677,
+                          "name": "amount",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 7655,
+                          "src": "1408:6:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_struct$_AssetAmount_$9196_memory_ptr",
+                            "typeString": "struct Types.AssetAmount memory"
+                          }
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "31",
+                          "id": 7678,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1445:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_1_by_1",
+                            "typeString": "int_const 1"
+                          },
+                          "value": "1"
+                        },
+                        {
+                          "argumentTypes": null,
+                          "arguments": [
+                            {
+                              "argumentTypes": null,
+                              "id": 7680,
+                              "name": "this",
+                              "nodeType": "Identifier",
+                              "overloadedDeclarations": [],
+                              "referencedDeclaration": 9919,
+                              "src": "1498:4:46",
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                "typeString": "contract DydxProtocol"
+                              }
+                            }
+                          ],
+                          "expression": {
+                            "argumentTypes": [
+                              {
+                                "typeIdentifier": "t_contract$_DydxProtocol_$7705",
+                                "typeString": "contract DydxProtocol"
+                              }
+                            ],
+                            "id": 7679,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": true,
+                            "lValueRequested": false,
+                            "nodeType": "ElementaryTypeNameExpression",
+                            "src": "1490:7:46",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_type$_t_address_$",
+                              "typeString": "type(address)"
+                            },
+                            "typeName": "address"
+                          },
+                          "id": 7681,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "kind": "typeConversion",
+                          "lValueRequested": false,
+                          "names": [],
+                          "nodeType": "FunctionCall",
+                          "src": "1490:13:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          }
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "30",
+                          "id": 7682,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1536:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          "value": "0"
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "30",
+                          "id": 7683,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "number",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1578:1:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          "value": "0"
+                        },
+                        {
+                          "argumentTypes": null,
+                          "hexValue": "",
+                          "id": 7684,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "kind": "string",
+                          "lValueRequested": false,
+                          "nodeType": "Literal",
+                          "src": "1610:2:46",
+                          "subdenomination": null,
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_stringliteral_c5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470",
+                            "typeString": "literal_string \"\""
+                          },
+                          "value": ""
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": [
+                          {
+                            "typeIdentifier": "t_enum$_ActionType_$7769",
+                            "typeString": "enum Actions.ActionType"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          {
+                            "typeIdentifier": "t_struct$_AssetAmount_$9196_memory_ptr",
+                            "typeString": "struct Types.AssetAmount memory"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_1_by_1",
+                            "typeString": "int_const 1"
+                          },
+                          {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          {
+                            "typeIdentifier": "t_rational_0_by_1",
+                            "typeString": "int_const 0"
+                          },
+                          {
+                            "typeIdentifier": "t_stringliteral_c5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470",
+                            "typeString": "literal_string \"\""
+                          }
+                        ],
+                        "expression": {
+                          "argumentTypes": null,
+                          "id": 7671,
+                          "name": "Actions",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 8290,
+                          "src": "1289:7:46",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_type$_t_contract$_Actions_$8290_$",
+                            "typeString": "type(library Actions)"
+                          }
+                        },
+                        "id": 7672,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "lValueRequested": false,
+                        "memberName": "ActionArgs",
+                        "nodeType": "MemberAccess",
+                        "referencedDeclaration": 7794,
+                        "src": "1289:18:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_type$_t_struct$_ActionArgs_$7794_storage_ptr_$",
+                          "typeString": "type(struct Actions.ActionArgs storage pointer)"
+                        }
+                      },
+                      "id": 7685,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "kind": "structConstructorCall",
+                      "lValueRequested": false,
+                      "names": [
+                        "actionType",
+                        "accountId",
+                        "amount",
+                        "primaryMarketId",
+                        "otherAddress",
+                        "secondaryMarketId",
+                        "otherAccountId",
+                        "data"
+                      ],
+                      "nodeType": "FunctionCall",
+                      "src": "1289:345:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_ActionArgs_$7794_memory",
+                        "typeString": "struct Actions.ActionArgs memory"
+                      }
+                    },
+                    "src": "1276:358:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_struct$_ActionArgs_$7794_memory",
+                      "typeString": "struct Actions.ActionArgs memory"
+                    }
+                  },
+                  "id": 7687,
+                  "nodeType": "ExpressionStatement",
+                  "src": "1276:358:46"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "id": 7691,
+                        "name": "accounts",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7622,
+                        "src": "1664:8:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                          "typeString": "struct Account.Info memory[] memory"
+                        }
+                      },
+                      {
+                        "argumentTypes": null,
+                        "id": 7692,
+                        "name": "actions",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7645,
+                        "src": "1674:7:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                          "typeString": "struct Actions.ActionArgs memory[] memory"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr",
+                          "typeString": "struct Account.Info memory[] memory"
+                        },
+                        {
+                          "typeIdentifier": "t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr",
+                          "typeString": "struct Actions.ActionArgs memory[] memory"
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 7688,
+                        "name": "soloMargin",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 7566,
+                        "src": "1645:10:46",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_ISoloMargin_$7562",
+                          "typeString": "contract ISoloMargin"
+                        }
+                      },
+                      "id": 7690,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "operate",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 7561,
+                      "src": "1645:18:46",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_external_nonpayable$_t_array$_t_struct$_Info_$7719_memory_$dyn_memory_ptr_$_t_array$_t_struct$_ActionArgs_$7794_memory_$dyn_memory_ptr_$returns$__$",
+                        "typeString": "function (struct Account.Info memory[] memory,struct Actions.ActionArgs memory[] memory) external"
+                      }
+                    },
+                    "id": 7693,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "1645:37:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 7694,
+                  "nodeType": "ExpressionStatement",
+                  "src": "1645:37:46"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 7696,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "deposit",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 7605,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 7602,
+                  "name": "_user",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7696,
+                  "src": "692:13:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 7601,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "692:7:46",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 7604,
+                  "name": "_amount",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7696,
+                  "src": "707:12:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_uint256",
+                    "typeString": "uint256"
+                  },
+                  "typeName": {
+                    "id": 7603,
+                    "name": "uint",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "707:4:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_uint256",
+                      "typeString": "uint256"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "691:29:46"
+            },
+            "returnParameters": {
+              "id": 7606,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "728:0:46"
+            },
+            "scope": 7705,
+            "src": "675:1014:46",
+            "stateMutability": "nonpayable",
+            "superFunction": 7509,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 7703,
+              "nodeType": "Block",
+              "src": "1749:8:46",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 7704,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "withdraw",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 7701,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 7698,
+                  "name": "_user",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7704,
+                  "src": "1713:13:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 7697,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "1713:7:46",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 7700,
+                  "name": "_amount",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 7704,
+                  "src": "1728:12:46",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_uint256",
+                    "typeString": "uint256"
+                  },
+                  "typeName": {
+                    "id": 7699,
+                    "name": "uint",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "1728:4:46",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_uint256",
+                      "typeString": "uint256"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "1712:29:46"
+            },
+            "returnParameters": {
+              "id": 7702,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "1749:0:46"
+            },
+            "scope": 7705,
+            "src": "1695:62:46",
+            "stateMutability": "nonpayable",
+            "superFunction": 7516,
+            "visibility": "public"
+          }
+        ],
+        "scope": 7706,
+        "src": "360:1399:46"
+      }
+    ],
+    "src": "0:1760:46"
+  },
+  "compiler": {
+    "name": "solc",
+    "version": "0.5.7+commit.6da8b019.Emscripten.clang"
+  },
+  "networks": {},
+  "schemaVersion": "3.0.9",
+  "updatedAt": "2019-08-05T10:03:58.141Z",
+  "devdoc": {
+    "methods": {}
+  },
+  "userdoc": {
+    "methods": {}
+  }
+}
